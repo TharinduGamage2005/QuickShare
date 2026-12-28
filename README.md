@@ -1,6 +1,6 @@
 Run on Windows
 
-1.Download or build quickshare.exe.
+1.Download quickshare.exe.
 
 2.Double-click quickshare.exe (or run it in terminal).
 
